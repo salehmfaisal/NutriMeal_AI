@@ -1,0 +1,20 @@
+# Python virtual environment (each machine creates its own)
+.venv/
+venv/
+env/
+
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Local user database — created fresh on each machine, keeps accounts private
+database/users.db
+
+# Editor / OS cruft
+.DS_Store
+.vscode/
+.idea/
+
+# Claude Code local config
+.claude/

@@ -1,0 +1,221 @@
+recipe_id,recipe_name,ingredients,cuisine_type,meal_type,calories,protein_g,carbs_g,fat_g,fiber_g,prep_time_minutes,diet_tags
+1,Veggie Scramble with Spinach,"eggs, spinach, onion, bell pepper, olive oil, salt",American,breakfast,351,21.3,7.7,26.8,2.0,12,low-carb;vegetarian;weight-loss-friendly;gluten-free
+2,Greek Yogurt Berry Bowl,"greek yogurt, blueberries, strawberries, honey, almonds",American,breakfast,304,24.1,36.1,8.6,4.5,5,high-protein;low-fat;vegetarian;weight-loss-friendly
+3,Classic Oatmeal with Banana,"oats (rolled oats), milk (2%), banana, cinnamon, honey",American,breakfast,433,16.4,79.8,7.5,10.0,10,low-fat;high-fiber;vegetarian;weight-loss-friendly
+4,Avocado Toast,"whole wheat bread, avocado, lemon, salt, black pepper",American,breakfast,338,11.3,38.8,17.2,11.4,8,high-fiber;vegetarian;vegan;weight-loss-friendly
+5,Bagel with Cream Cheese,"bagel, cream cheese, tomato",American,breakfast,367,11.7,46.9,15.0,2.2,5,vegetarian;weight-loss-friendly;quick-meal
+6,Protein Pancakes,"eggs, oats (rolled oats), banana, whey protein powder, maple syrup",American,breakfast,632,48.0,74.9,17.2,8.7,15,high-protein;high-fiber;vegetarian;weight-gain-friendly
+7,Breakfast Burrito,"eggs, tortilla (flour), black beans, cheddar cheese, bell pepper, onion",Mexican,breakfast,589,33.9,50.2,28.0,7.7,15,high-protein;high-fiber;vegetarian;balanced
+8,Shakshuka,"eggs, tomato, onion, bell pepper, garlic, olive oil, feta cheese",Middle Eastern,breakfast,478,23.1,20.0,35.2,4.4,25,low-carb;vegetarian;weight-loss-friendly;gluten-free
+9,Smoothie Bowl,"banana, blueberries, greek yogurt, chia seeds, almond butter",American,breakfast,370,19.3,47.9,13.9,11.2,8,high-fiber;vegetarian;weight-loss-friendly;gluten-free
+10,Cottage Cheese with Peaches,"cottage cheese, peach, honey, walnuts",American,breakfast,371,25.6,28.5,18.7,2.8,5,high-protein;vegetarian;weight-loss-friendly;gluten-free
+11,Whole Wheat Waffles,"whole wheat flour, eggs, milk (2%), butter, maple syrup",American,breakfast,653,25.2,92.0,23.7,10.7,15,high-protein;high-fiber;vegetarian;weight-gain-friendly
+12,Breakfast Quesadilla,"tortilla (flour), eggs, cheddar cheese, ham",Mexican,breakfast,560,36.3,32.8,30.9,1.6,10,high-protein;quick-meal
+13,Chia Pudding,"chia seeds, milk (2%), honey, raspberries",American,breakfast,366,14.0,45.0,16.6,17.0,5,high-fiber;vegetarian;weight-loss-friendly;gluten-free
+14,French Toast,"white bread, eggs, milk (2%), cinnamon, maple syrup, butter",French,breakfast,552,23.3,63.2,23.2,3.2,15,vegetarian;balanced;quick-meal
+15,Turkey Bacon and Eggs,"bacon, eggs, whole wheat bread",American,breakfast,551,38.2,26.5,32.1,3.6,12,high-protein;dairy-free;quick-meal
+16,Mango Yogurt Parfait,"plain yogurt, mango, oats (rolled oats), honey",Indian,breakfast,317,12.2,51.6,8.4,4.8,5,low-fat;vegetarian;weight-loss-friendly;gluten-free
+17,Vegetable Tofu Scramble,"tofu, spinach, mushroom, onion, olive oil, black pepper",American,breakfast,237,15.1,9.4,17.6,2.6,12,low-carb;vegetarian;vegan;weight-loss-friendly
+18,Buckwheat Porridge,"buckwheat, milk (2%), blueberries, honey",Eastern European,breakfast,355,14.5,67.2,5.8,7.2,15,low-fat;high-fiber;vegetarian;weight-loss-friendly
+19,Egg White Veggie Omelet,"egg whites, spinach, mushroom, tomato, feta cheese",Mediterranean,breakfast,185,25.9,6.6,6.0,1.8,10,high-protein;low-carb;low-fat;vegetarian
+20,Peanut Butter Banana Toast,"whole wheat bread, peanut butter, banana, cinnamon",American,breakfast,441,17.8,58.3,17.9,9.1,5,high-fiber;vegetarian;vegan;weight-loss-friendly
+21,Breakfast Polenta with Berries,"cornmeal/polenta, milk (2%), blueberries, maple syrup",Italian,breakfast,370,10.4,73.5,5.4,5.8,15,low-fat;vegetarian;weight-loss-friendly;gluten-free
+22,Salmon and Egg Breakfast Plate,"salmon, eggs, cucumber, lemon",Scandinavian,breakfast,330,29.7,3.5,21.8,0.5,12,high-protein;low-carb;weight-loss-friendly;gluten-free
+23,Ricotta Toast with Honey,"whole wheat bread, ricotta cheese, honey, walnuts",Italian,breakfast,456,20.5,45.5,22.6,5.2,6,vegetarian;weight-loss-friendly;balanced;quick-meal
+24,Breakfast Burrito Bowl,"black beans, eggs, avocado, tomato, corn",Mexican,breakfast,438,25.2,42.0,21.1,14.4,15,high-protein;high-fiber;vegetarian;weight-loss-friendly
+25,Apple Cinnamon Oatmeal,"oats (rolled oats), apple, milk (2%), cinnamon, raisins",American,breakfast,410,16.1,74.4,7.4,10.4,12,low-fat;high-fiber;vegetarian;weight-loss-friendly
+26,Kale and Feta Egg Muffins,"eggs, kale, feta cheese, onion",Mediterranean,breakfast,339,25.7,8.3,23.3,1.8,20,high-protein;low-carb;vegetarian;weight-loss-friendly
+27,Cocoa Overnight Oats,"oats (rolled oats), milk (2%), cocoa powder, banana, honey",American,breakfast,433,18.1,79.4,8.8,12.2,8,low-fat;high-fiber;vegetarian;weight-loss-friendly
+28,Breakfast Hash with Sweet Potato,"sweet potato, eggs, onion, bell pepper, olive oil",American,breakfast,394,16.0,35.8,21.3,5.6,20,vegetarian;weight-loss-friendly;gluten-free;dairy-free
+29,Muesli with Milk,"oats (rolled oats), almonds, raisins, milk (2%)",European,breakfast,499,21.1,68.8,17.8,9.6,5,high-fiber;vegetarian;weight-loss-friendly;gluten-free
+30,Spinach and Mushroom Frittata,"eggs, spinach, mushroom, parmesan cheese, olive oil",Italian,breakfast,509,37.0,6.8,38.2,1.7,25,high-protein;low-carb;vegetarian;gluten-free
+31,Pumpkin Spice Oatmeal,"oats (rolled oats), pumpkin, milk (2%), cinnamon, maple syrup",American,breakfast,373,16.1,64.0,7.3,7.8,12,low-fat;high-fiber;vegetarian;weight-loss-friendly
+32,Smoked Salmon Bagel,"bagel, salmon, cream cheese, cucumber, lemon",American,breakfast,458,23.3,46.9,19.6,2.2,8,weight-loss-friendly;balanced;quick-meal
+33,Tropical Fruit Salad,"mango, pineapple, kiwi, lime",Caribbean,breakfast,162,2.2,40.9,0.9,5.7,10,low-fat;vegetarian;vegan;gluten-free
+34,Cinnamon Raisin Bagel,"bagel, cream cheese, raisins, cinnamon",American,breakfast,390,11.5,62.0,11.7,3.2,5,low-fat;vegetarian;weight-loss-friendly;quick-meal
+35,Veggie Breakfast Wrap,"tortilla (flour), eggs, spinach, tomato, cheddar cheese",American,breakfast,454,25.3,34.3,23.9,2.6,10,high-protein;vegetarian;weight-loss-friendly;quick-meal
+36,Barley Porridge with Fruit,"barley, milk (2%), apple, honey",European,breakfast,221,6.8,43.6,3.4,4.2,20,low-fat;vegetarian
+37,Egg and Avocado Salad Cups,"eggs, avocado, lettuce, lemon",American,breakfast,368,21.6,10.2,28.3,6.0,10,low-carb;high-fiber;vegetarian;weight-loss-friendly
+38,Banana Walnut Muffuletta Toast,"whole wheat bread, banana, walnuts, honey",American,breakfast,414,13.2,60.2,15.8,7.9,6,high-fiber;vegetarian;weight-loss-friendly;dairy-free
+39,Sunrise Smoothie,"banana, orange, greek yogurt, honey",American,breakfast,237,14.0,47.2,0.9,5.0,5,low-fat;vegetarian;weight-loss-friendly;gluten-free
+40,Chorizo-Style Turkey Breakfast Skillet,"ground turkey, eggs, bell pepper, onion, olive oil",Mexican,breakfast,444,40.7,6.3,28.2,1.4,18,high-protein;low-carb;weight-loss-friendly;gluten-free
+41,Cornbread with Butter,"cornmeal/polenta, eggs, milk (2%), butter, honey",American,breakfast,613,17.9,77.0,27.7,5.9,25,vegetarian;weight-gain-friendly;gluten-free
+42,Dates and Almond Butter Toast,"whole wheat bread, almond butter, dates",Middle Eastern,breakfast,410,14.9,56.0,16.4,8.8,5,high-fiber;vegetarian;vegan;weight-loss-friendly
+43,Pistachio Yogurt Bowl,"plain yogurt, pistachios, honey, pomegranate",Middle Eastern,breakfast,329,12.1,35.1,17.7,4.3,6,vegetarian;weight-loss-friendly;gluten-free;quick-meal
+44,Broccoli Cheddar Egg Bake,"eggs, broccoli, cheddar cheese, milk (2%)",American,breakfast,481,36.4,8.4,34.0,1.6,25,high-protein;low-carb;vegetarian;weight-loss-friendly
+45,Rice Porridge (Congee),"white rice, chicken broth, garlic, egg whites",Chinese,breakfast,127,10.0,19.7,0.6,0.3,30,high-protein;low-carb;low-fat;vegetarian
+46,Fig and Ricotta Toast,"whole wheat bread, ricotta cheese, honey, walnuts",Italian,breakfast,429,19.3,42.7,21.3,5.2,6,vegetarian;weight-loss-friendly;balanced;quick-meal
+47,Turkey Sausage Breakfast Bowl,"ground turkey, sweet potato, spinach, olive oil",American,breakfast,360,29.8,21.5,17.3,3.9,20,high-protein;low-carb;weight-loss-friendly;gluten-free
+48,Grilled Chicken Caesar Salad,"chicken breast, lettuce, parmesan cheese, olive oil, white bread",American,lunch,561,58.3,18.4,27.4,2.0,20,high-protein;low-carb
+49,Turkey and Avocado Wrap,"tortilla (flour), turkey breast, avocado, lettuce, tomato",American,lunch,458,37.7,42.8,15.2,6.6,10,high-protein;high-fiber;weight-loss-friendly;dairy-free
+50,Quinoa Chickpea Salad,"quinoa, chickpeas, cucumber, tomato, feta cheese, olive oil",Mediterranean,lunch,566,20.8,59.1,28.6,12.0,20,high-fiber;vegetarian;gluten-free
+51,Chicken Burrito Bowl,"chicken breast, brown rice, black beans, corn, avocado, tomato",Mexican,lunch,673,60.7,73.7,15.3,14.4,25,high-protein;high-fiber;weight-gain-friendly;gluten-free
+52,Tuna Salad Sandwich,"tuna, whole wheat bread, mayonnaise, celery, lettuce",American,lunch,475,43.4,30.3,19.1,4.9,10,high-protein;weight-loss-friendly;dairy-free;balanced
+53,Greek Salad with Feta,"cucumber, tomato, feta cheese, onion, olive oil, kidney beans",Greek,lunch,412,15.7,26.4,28.4,6.0,12,high-fiber;vegetarian;weight-loss-friendly;gluten-free
+54,Beef and Vegetable Stir Fry,"ground beef (lean), broccoli, carrots, bell pepper, soy sauce, sesame oil",Chinese,lunch,485,43.6,13.8,28.7,4.7,20,high-protein;low-carb;weight-loss-friendly;gluten-free
+55,Lentil Soup,"lentils, carrots, onion, celery, vegetable broth, olive oil",Mediterranean,lunch,328,15.8,44.5,11.2,15.0,35,low-fat;high-fiber;vegetarian;vegan
+56,Falafel Wrap,"chickpeas, tortilla (flour), lettuce, tomato, tahini",Middle Eastern,lunch,595,23.4,83.8,20.1,16.1,25,high-fiber;vegetarian;vegan;dairy-free
+57,Chicken Caesar Wrap,"chicken breast, tortilla (flour), lettuce, parmesan cheese",American,lunch,524,54.3,37.7,15.8,2.3,12,high-protein;balanced;quick-meal
+58,Shrimp Tacos,"shrimp, tortilla (corn), cabbage, lime, avocado",Mexican,lunch,359,40.9,34.4,8.1,8.0,18,high-protein;low-fat;high-fiber;weight-loss-friendly
+59,Mediterranean Couscous Bowl,"couscous, chickpeas, cucumber, tomato, olive oil, feta cheese",Mediterranean,lunch,497,16.9,55.5,23.9,8.8,15,high-fiber;vegetarian;weight-loss-friendly;quick-meal
+60,Turkey Chili,"ground turkey, kidney beans, tomato, onion, bell pepper",American,lunch,445,51.2,34.5,11.4,9.5,35,high-protein;low-fat;high-fiber;weight-loss-friendly
+61,Vietnamese Rice Noodle Salad,"rice noodles, shrimp, carrots, cucumber, lime, peanut butter",Thai,lunch,349,30.8,40.8,8.3,4.0,20,high-protein;low-fat;weight-loss-friendly;gluten-free
+62,Chicken Quinoa Power Bowl,"chicken breast, quinoa, spinach, avocado, tomato",American,lunch,490,54.6,33.2,15.3,8.3,25,high-protein;high-fiber;weight-loss-friendly;gluten-free
+63,Egg Salad Sandwich,"eggs, whole wheat bread, mayonnaise, celery",American,lunch,545,28.9,31.1,34.0,4.5,10,high-protein;vegetarian;dairy-free;quick-meal
+64,Black Bean and Corn Salad,"black beans, corn, bell pepper, onion, lime, olive oil",Mexican,lunch,354,14.3,52.1,12.0,14.2,10,high-fiber;vegetarian;vegan;weight-loss-friendly
+65,Chicken Noodle Soup,"chicken breast, rice noodles, carrots, celery, chicken broth",American,lunch,291,35.0,26.9,4.2,2.8,30,high-protein;low-fat;weight-loss-friendly;gluten-free
+66,Caprese Sandwich,"white bread, tomato, mozzarella cheese, olive oil",Italian,lunch,483,21.1,43.6,22.9,2.9,8,vegetarian;weight-loss-friendly;balanced;quick-meal
+67,Pork Tenderloin with Roasted Vegetables,"pork tenderloin, broccoli, carrots, olive oil",American,lunch,399,41.8,11.0,20.7,3.8,35,high-protein;low-carb;weight-loss-friendly;gluten-free
+68,Chickpea Curry Bowl,"chickpeas, brown rice, onion, tomato, coconut oil",Indian,lunch,562,17.8,80.4,20.1,14.9,30,high-fiber;vegetarian;vegan;gluten-free
+69,Cobb Salad,"chicken breast, eggs, bacon, lettuce, avocado, cheddar cheese",American,lunch,666,65.7,8.0,40.9,4.4,20,high-protein;low-carb;weight-gain-friendly;gluten-free
+70,Miso Salmon with Rice,"salmon, white rice, bok choy, soy sauce, sesame oil",Japanese,lunch,565,35.8,38.5,28.7,1.2,25,high-protein;gluten-free;dairy-free
+71,Tempeh Buddha Bowl,"tempeh, brown rice, kale, carrots, tahini",American,lunch,525,33.0,54.8,22.8,17.5,25,high-protein;high-fiber;vegetarian;vegan
+72,Chicken Pesto Pasta,"chicken breast, whole wheat pasta, olive oil, parmesan cheese, tomato",Italian,lunch,625,57.3,35.5,28.5,5.7,22,high-protein;weight-gain-friendly;balanced
+73,Turkey Club Sandwich,"turkey breast, bacon, whole wheat bread, lettuce, tomato, mayonnaise",American,lunch,607,52.4,35.4,27.8,5.6,12,high-protein;weight-gain-friendly;dairy-free;balanced
+74,Beef Barley Soup,"ground beef (lean), barley, carrots, celery, vegetable broth",American,lunch,405,34.9,32.2,15.2,5.4,40,high-protein;weight-loss-friendly;dairy-free;balanced
+75,Edamame Rice Bowl,"edamame, brown rice, carrots, soy sauce, sesame oil",Japanese,lunch,403,19.0,50.5,15.6,9.8,15,high-fiber;vegetarian;vegan;weight-loss-friendly
+76,Cauliflower Rice Chicken Bowl,"chicken breast, cauliflower, bell pepper, olive oil",American,lunch,407,49.9,10.5,18.0,4.0,20,high-protein;low-carb;weight-loss-friendly;gluten-free
+77,Shrimp and Avocado Salad,"shrimp, avocado, lettuce, tomato, lime",Mexican,lunch,265,34.2,11.5,11.0,6.6,15,high-protein;low-carb;low-fat;high-fiber
+78,Grilled Cheese and Tomato Soup,"white bread, cheddar cheese, butter, tomato",American,lunch,552,23.6,45.8,30.8,3.7,15,vegetarian;quick-meal
+79,Moroccan Chickpea Stew,"chickpeas, sweet potato, tomato, onion, cinnamon",Middle Eastern,lunch,371,16.4,70.4,4.3,17.3,35,low-fat;high-fiber;vegetarian;vegan
+80,Salmon Salad with Quinoa,"salmon, quinoa, spinach, lemon, olive oil",Mediterranean,lunch,511,32.5,24.0,31.6,4.2,20,high-protein;low-carb;gluten-free;dairy-free
+81,Ham and Cheese Sandwich,"ham, cheddar cheese, white bread, mustard",American,lunch,510,36.5,41.6,21.1,2.2,8,high-protein;balanced;quick-meal
+82,Thai Peanut Chicken Salad,"chicken breast, cabbage, carrots, peanut butter, lime",Thai,lunch,392,50.0,14.5,15.3,4.9,18,high-protein;low-carb;weight-loss-friendly;gluten-free
+83,Vegetarian Chili,"black beans, kidney beans, tomato, onion, bell pepper",American,lunch,339,21.4,63.0,1.5,20.0,35,low-fat;high-fiber;vegetarian;vegan
+84,Cod and Vegetable Bake,"cod, zucchini, tomato, olive oil",Mediterranean,lunch,252,28.1,4.5,13.4,1.4,25,high-protein;low-carb;weight-loss-friendly;gluten-free
+85,Chicken Fajita Bowl,"chicken breast, bell pepper, onion, brown rice, lime",Mexican,lunch,440,51.1,40.6,6.8,4.5,20,high-protein;low-fat;weight-loss-friendly;gluten-free
+86,Butternut Squash Soup,"butternut squash, onion, vegetable broth, heavy cream",American,lunch,220,3.8,30.2,11.3,4.7,30,low-fat;vegetarian;gluten-free
+87,Turkey Meatball Sub,"ground turkey, white bread, tomato, mozzarella cheese",Italian,lunch,599,57.0,42.4,20.0,2.6,25,high-protein;balanced
+88,Tofu Stir Fry Bowl,"tofu, broccoli, carrots, brown rice, soy sauce",Chinese,lunch,316,18.9,44.2,8.8,5.9,20,low-fat;vegetarian;vegan;weight-loss-friendly
+89,Spinach Feta Wrap,"tortilla (flour), spinach, feta cheese, tomato",Mediterranean,lunch,341,13.2,40.7,14.1,3.4,8,vegetarian;weight-loss-friendly;balanced;quick-meal
+90,Chicken Tortilla Soup,"chicken breast, tortilla (corn), tomato, corn, chicken broth",Mexican,lunch,378,46.7,33.0,7.0,4.9,30,high-protein;low-fat;weight-loss-friendly;gluten-free
+91,Roast Beef Sandwich,"ground beef (lean), white bread, lettuce, mustard",American,lunch,484,39.4,40.6,17.4,2.6,20,high-protein;weight-loss-friendly;dairy-free;balanced
+92,Salmon Poke Bowl,"salmon, white rice, cucumber, avocado, soy sauce",Japanese,lunch,553,34.2,43.2,26.6,4.2,15,high-protein;gluten-free;dairy-free;balanced
+93,Barley Vegetable Salad,"barley, cucumber, tomato, feta cheese, olive oil",Mediterranean,lunch,328,7.5,33.9,19.0,4.8,20,vegetarian
+94,Chicken Shawarma Bowl,"chicken thigh, couscous, cucumber, tomato, tahini",Middle Eastern,lunch,531,46.1,30.1,24.8,3.6,25,high-protein;dairy-free;balanced
+95,Southwest Black Bean Bowl,"black beans, brown rice, corn, avocado, lime",Mexican,lunch,460,17.9,79.4,10.0,18.3,15,low-fat;high-fiber;vegetarian;vegan
+96,Pesto Zucchini Noodles with Shrimp,"zucchini, shrimp, olive oil, parmesan cheese",Italian,lunch,373,40.7,5.7,21.6,1.5,18,high-protein;low-carb;weight-loss-friendly;gluten-free
+97,Chicken and Rice Soup,"chicken breast, white rice, carrots, celery, chicken broth",American,lunch,308,35.7,29.5,4.3,2.4,30,high-protein;low-fat;weight-loss-friendly;gluten-free
+98,Steak Salad,"ground beef (lean), lettuce, tomato, bell pepper, olive oil",American,lunch,468,41.4,7.2,30.4,2.7,20,high-protein;low-carb;weight-loss-friendly;gluten-free
+99,Vegetable Fried Rice,"white rice, peas, carrots, eggs, soy sauce, sesame oil",Chinese,lunch,422,15.9,54.6,15.4,4.7,15,vegetarian;weight-loss-friendly;gluten-free;dairy-free
+100,Hummus and Veggie Plate,"chickpeas, cucumber, carrots, bell pepper, olive oil",Middle Eastern,lunch,368,13.0,46.5,15.7,12.9,10,high-fiber;vegetarian;vegan;weight-loss-friendly
+101,Turkey Lettuce Wraps,"ground turkey, lettuce, carrots, soy sauce",Asian,lunch,295,42.5,6.1,10.8,2.0,15,high-protein;low-carb;low-fat;weight-loss-friendly
+102,Baked Tilapia with Quinoa,"tilapia, quinoa, asparagus, olive oil",American,lunch,396,36.5,26.2,16.7,4.5,25,high-protein;weight-loss-friendly;gluten-free;dairy-free
+103,Chicken Waldorf Salad,"chicken breast, apple, walnuts, lettuce, greek yogurt",American,lunch,420,48.4,17.0,18.2,4.0,15,high-protein;low-carb;weight-loss-friendly;gluten-free
+104,Vegetable Barley Stew,"barley, carrots, celery, onion, vegetable broth",European,lunch,173,4.2,38.8,0.9,6.4,40,low-fat;high-fiber;vegetarian;vegan
+105,Buffalo Chicken Wrap,"chicken breast, tortilla (flour), lettuce, cheddar cheese",American,lunch,575,57.2,37.2,20.3,2.3,15,high-protein;balanced;quick-meal
+106,Baked Salmon with Asparagus,"salmon, asparagus, olive oil, lemon",American,dinner,531,39.1,5.3,39.3,2.5,25,high-protein;low-carb;gluten-free;dairy-free
+107,Spaghetti with Turkey Meatballs,"whole wheat pasta, ground turkey, tomato, parmesan cheese, garlic",Italian,dinner,594,59.8,46.4,19.7,7.8,35,high-protein;high-fiber;balanced
+108,Beef Stir Fry with Brown Rice,"ground beef (lean), brown rice, broccoli, bell pepper, soy sauce",Chinese,dinner,582,49.8,47.4,21.1,5.7,25,high-protein;gluten-free;dairy-free;balanced
+109,Chicken Tikka Masala,"chicken thigh, white rice, tomato, heavy cream, garlic",Indian,dinner,734,53.0,49.3,34.7,1.9,40,high-protein;weight-gain-friendly;gluten-free;balanced
+110,Grilled Steak with Sweet Potato,"ground beef (lean), sweet potato, green beans, butter",American,dinner,660,56.1,35.8,32.4,6.7,30,high-protein;high-fiber;weight-gain-friendly;gluten-free
+111,Shrimp Scampi,"shrimp, white pasta, garlic, butter, olive oil",Italian,dinner,636,51.4,40.5,30.4,2.1,20,high-protein;weight-gain-friendly;balanced
+112,Roast Chicken with Vegetables,"chicken thigh, carrots, potato, onion, olive oil",American,dinner,696,55.7,32.7,37.1,5.7,60,high-protein;weight-gain-friendly;gluten-free;dairy-free
+113,Beef Tacos,"ground beef (lean), tortilla (corn), cheddar cheese, lettuce, tomato",Mexican,dinner,696,57.2,38.9,34.9,6.0,25,high-protein;high-fiber;weight-gain-friendly;gluten-free
+114,Pork Chops with Mashed Potato,"pork tenderloin, potato, butter, green beans",American,dinner,525,51.8,35.5,18.8,5.9,35,high-protein;gluten-free;balanced
+115,Vegetable Curry with Rice,"chickpeas, cauliflower, white rice, coconut oil, onion",Indian,dinner,578,18.0,86.6,19.0,13.2,35,high-fiber;vegetarian;vegan;gluten-free
+116,Baked Cod with Quinoa Pilaf,"cod, quinoa, spinach, olive oil",Mediterranean,dinner,423,39.5,29.9,16.0,5.0,30,high-protein;weight-loss-friendly;gluten-free;dairy-free
+117,Chicken Parmesan,"chicken breast, whole wheat pasta, mozzarella cheese, tomato",Italian,dinner,616,74.6,37.5,16.6,6.3,40,high-protein;high-fiber;weight-gain-friendly
+118,Beef and Broccoli,"ground beef (lean), broccoli, white rice, soy sauce, sesame oil",Chinese,dinner,668,51.9,44.0,31.3,3.2,25,high-protein;weight-gain-friendly;gluten-free;dairy-free
+119,Salmon Teriyaki Bowl,"salmon, white rice, broccoli, soy sauce, maple syrup",Japanese,dinner,593,41.6,51.5,23.6,2.5,25,high-protein;gluten-free;dairy-free;balanced
+120,Turkey Meatloaf with Green Beans,"ground turkey, green beans, ketchup, whole wheat flour",American,dinner,471,58.7,26.6,14.7,4.9,55,high-protein;weight-loss-friendly;dairy-free
+121,Lamb-Style Beef Curry,"ground beef (lean), white rice, onion, tomato, coconut oil",Indian,dinner,710,52.0,47.2,34.1,2.4,45,high-protein;weight-gain-friendly;gluten-free;dairy-free
+122,Vegetable Lasagna,"whole wheat pasta, zucchini, ricotta cheese, mozzarella cheese, tomato",Italian,dinner,538,33.4,44.0,25.1,7.3,55,high-protein;high-fiber;vegetarian;balanced
+123,Chicken Fried Rice,"chicken breast, white rice, peas, eggs, soy sauce",Chinese,dinner,584,62.3,50.9,12.7,3.6,25,high-protein;gluten-free;dairy-free;balanced
+124,Baked Tilapia Tacos,"tilapia, tortilla (corn), cabbage, avocado, lime",Mexican,dinner,402,37.9,39.4,12.2,9.3,25,high-protein;high-fiber;weight-loss-friendly;gluten-free
+125,Beef Bourguignon,"ground beef (lean), carrots, onion, potato, vegetable broth",French,dinner,574,56.1,31.1,24.5,5.3,90,high-protein;gluten-free;dairy-free;balanced
+126,Chickpea and Spinach Stew,"chickpeas, spinach, tomato, onion, olive oil",Middle Eastern,dinner,421,17.9,54.3,16.7,15.8,35,high-fiber;vegetarian;vegan;weight-loss-friendly
+127,Grilled Salmon with Couscous,"salmon, couscous, zucchini, lemon",Mediterranean,dinner,514,40.6,33.3,23.3,2.8,25,high-protein;dairy-free;balanced
+128,Chicken Alfredo Pasta,"chicken breast, whole wheat pasta, heavy cream, parmesan cheese, butter",Italian,dinner,878,70.0,37.9,49.8,5.5,30,high-protein;weight-gain-friendly
+129,Turkey Chili with Cornbread,"ground turkey, kidney beans, tomato, cornmeal/polenta",American,dinner,666,60.4,74.1,14.8,12.0,40,high-protein;high-fiber;weight-gain-friendly;gluten-free
+130,Duck Breast with Roasted Vegetables,"duck breast, carrots, brussels sprouts, olive oil",French,dinner,511,43.3,13.8,31.4,5.0,35,high-protein;low-carb;gluten-free;dairy-free
+131,Baked Ziti,"whole wheat pasta, mozzarella cheese, tomato, ricotta cheese, ground beef (lean)",Italian,dinner,740,60.3,45.3,34.3,7.3,45,high-protein;high-fiber;weight-gain-friendly;balanced
+132,Pad Thai,"rice noodles, shrimp, eggs, peanut butter, lime, bell pepper",Thai,dinner,521,47.3,46.5,17.5,4.0,25,high-protein;gluten-free;dairy-free;balanced
+133,Beef and Vegetable Kebabs,"ground beef (lean), bell pepper, onion, zucchini, olive oil",Middle Eastern,dinner,545,48.9,10.1,34.0,2.7,30,high-protein;low-carb;gluten-free;dairy-free
+134,Baked Chicken Thighs with Rice,"chicken thigh, brown rice, green beans, olive oil",American,dinner,733,57.5,44.0,35.3,4.6,45,high-protein;weight-gain-friendly;gluten-free;dairy-free
+135,Vegetable Paella,"white rice, bell pepper, peas, tomato, olive oil, shrimp",Spanish,dinner,510,32.2,58.5,16.3,5.5,40,high-protein;gluten-free;dairy-free;balanced
+136,Coq au Vin Style Chicken,"chicken thigh, mushroom, onion, carrots, vegetable broth",French,dinner,488,56.0,14.4,22.4,3.3,60,high-protein;low-carb;weight-loss-friendly;gluten-free
+137,Sesame Ginger Salmon,"salmon, brown rice, bok choy, sesame oil, soy sauce",Asian,dinner,647,40.5,38.0,36.3,3.0,25,high-protein;weight-gain-friendly;gluten-free;dairy-free
+138,Beef Enchiladas,"ground beef (lean), tortilla (corn), cheddar cheese, tomato",Mexican,dinner,759,60.1,43.9,38.5,6.6,40,high-protein;high-fiber;weight-gain-friendly;gluten-free
+139,Miso Glazed Cod,"cod, white rice, bok choy, soy sauce",Japanese,dinner,337,36.1,41.6,1.8,1.4,25,high-protein;low-fat;weight-loss-friendly;gluten-free
+140,Vegetable Stir Fry with Tofu,"tofu, broccoli, carrots, bell pepper, brown rice, soy sauce",Chinese,dinner,376,22.1,53.5,10.1,7.7,25,low-fat;high-fiber;vegetarian;vegan
+141,Herb Roasted Turkey Breast,"turkey breast, sweet potato, green beans, olive oil",American,dinner,513,63.7,31.7,14.3,6.1,50,high-protein;high-fiber;gluten-free;dairy-free
+142,Lentil Shepherd's Pie,"lentils, potato, carrots, onion, butter",British,dinner,472,19.1,72.3,13.1,19.0,55,high-fiber;vegetarian;weight-loss-friendly;gluten-free
+143,Grilled Shrimp Skewers with Quinoa,"shrimp, quinoa, bell pepper, lime, olive oil",Mediterranean,dinner,442,44.8,32.7,15.2,5.2,25,high-protein;weight-loss-friendly;gluten-free;dairy-free
+144,Beef and Mushroom Stroganoff,"ground beef (lean), mushroom, white pasta, sour cream",Eastern European,dinner,651,55.1,39.8,29.8,2.7,35,high-protein;weight-gain-friendly;balanced
+145,Baked Chicken Parmesan Zucchini Boats,"chicken breast, zucchini, mozzarella cheese, tomato",Italian,dinner,444,63.1,8.9,14.9,2.5,40,high-protein;low-carb;weight-loss-friendly;gluten-free
+146,Sweet and Sour Pork,"pork tenderloin, pineapple, bell pepper, white rice, ketchup",Chinese,dinner,504,49.2,58.7,6.7,3.0,30,high-protein;low-fat;gluten-free;dairy-free
+147,Spinach Stuffed Chicken Breast,"chicken breast, spinach, feta cheese, olive oil",Mediterranean,dinner,521,66.3,3.8,25.6,1.3,35,high-protein;low-carb;gluten-free
+148,Butternut Squash Risotto,"white rice, butternut squash, parmesan cheese, butter, vegetable broth",Italian,dinner,509,17.8,62.2,21.7,3.0,40,vegetarian;gluten-free
+149,Fish Curry with Rice,"tilapia, white rice, tomato, onion, coconut oil",Indian,dinner,518,39.4,49.1,18.4,2.2,35,high-protein;gluten-free;dairy-free;balanced
+150,Chicken Souvlaki with Couscous,"chicken breast, couscous, cucumber, tomato, olive oil",Greek,dinner,567,61.6,34.3,18.9,2.7,30,high-protein;dairy-free;balanced
+151,Beef and Barley Stew,"ground beef (lean), barley, carrots, celery, vegetable broth",American,dinner,561,50.9,38.4,22.5,6.4,75,high-protein;high-fiber;dairy-free;balanced
+152,Teriyaki Tofu with Vegetables,"tofu, brown rice, broccoli, carrots, soy sauce, maple syrup",Japanese,dinner,403,22.4,59.3,10.5,6.5,25,low-fat;high-fiber;vegetarian;vegan
+153,Chicken Marsala,"chicken breast, mushroom, white pasta, butter",Italian,dinner,595,65.2,35.5,20.3,2.6,35,high-protein;balanced
+154,Baked Ham with Roasted Vegetables,"ham, sweet potato, brussels sprouts, olive oil",American,dinner,513,42.6,36.0,22.3,6.9,45,high-protein;high-fiber;gluten-free;dairy-free
+155,Eggplant Parmesan,"eggplant, mozzarella cheese, tomato, parmesan cheese, olive oil",Italian,dinner,480,25.9,18.8,33.1,7.4,45,high-protein;low-carb;high-fiber;vegetarian
+156,Salmon Cakes with Quinoa Salad,"salmon, quinoa, egg whites, bell pepper",American,dinner,510,42.7,28.2,23.9,4.2,30,high-protein;gluten-free;dairy-free;balanced
+157,Vegetable Chow Mein,"rice noodles, cabbage, carrots, bell pepper, soy sauce, sesame oil",Chinese,dinner,313,5.8,50.1,10.7,5.8,20,low-fat;vegetarian;vegan;gluten-free
+158,Beef Bulgogi with Rice,"ground beef (lean), white rice, carrots, soy sauce, sesame oil",Korean,dinner,689,52.4,45.0,32.2,2.1,25,high-protein;weight-gain-friendly;gluten-free;dairy-free
+159,Chicken and Vegetable Skewers,"chicken breast, zucchini, bell pepper, onion, olive oil",Mediterranean,dinner,448,57.6,9.2,18.9,2.5,30,high-protein;low-carb;weight-loss-friendly;gluten-free
+160,Baked Halibut-Style Cod with Farro,"cod, farro, asparagus, olive oil",Mediterranean,dinner,667,47.4,83.1,16.3,11.7,35,high-protein;high-fiber;weight-gain-friendly;dairy-free
+161,Stuffed Bell Peppers,"ground turkey, bell pepper, brown rice, tomato, cheddar cheese",American,dinner,586,55.6,38.1,22.6,5.7,45,high-protein;gluten-free;balanced
+162,Chicken Pot Pie Filling with Biscuit Top,"chicken breast, carrots, peas, whole wheat flour, butter, milk (2%)",American,dinner,655,63.4,44.8,24.9,8.8,50,high-protein;high-fiber;weight-gain-friendly;balanced
+163,Vegetable and Bean Stew,"kidney beans, black beans, tomato, carrots, onion",Mexican,dinner,359,22.3,67.5,1.5,20.8,40,low-fat;high-fiber;vegetarian;vegan
+164,Pan Seared Duck with Cherries,"duck breast, cherries, brown rice, butter",French,dinner,632,46.5,43.5,29.5,3.6,35,high-protein;weight-gain-friendly;gluten-free;balanced
+165,Pistachio Crusted Salmon,"salmon, pistachios, quinoa, asparagus",Mediterranean,dinner,680,47.6,36.4,38.7,8.0,30,high-protein;high-fiber;weight-gain-friendly;gluten-free
+166,Chicken Vindaloo,"chicken thigh, white rice, tomato, onion, coconut oil",Indian,dinner,732,54.8,50.5,33.3,2.5,45,high-protein;weight-gain-friendly;gluten-free;dairy-free
+167,Baked Salmon with Sweet Potato Mash,"salmon, sweet potato, butter, green beans",American,dinner,599,38.6,37.1,32.8,6.7,35,high-protein;high-fiber;gluten-free
+168,Sausage and Peppers (Turkey),"ground turkey, bell pepper, onion, olive oil, whole wheat pasta",Italian,dinner,584,52.9,36.6,25.4,7.0,30,high-protein;high-fiber;dairy-free;balanced
+169,Vegetable Ratatouille,"eggplant, zucchini, tomato, bell pepper, olive oil",French,dinner,215,3.9,17.3,15.9,6.7,40,low-carb;high-fiber;vegetarian;vegan
+170,Ginger Beef with Bok Choy,"ground beef (lean), bok choy, white rice, soy sauce, sesame oil",Chinese,dinner,659,50.7,42.2,31.1,1.6,25,high-protein;weight-gain-friendly;gluten-free;dairy-free
+171,Baked Chicken with Butternut Squash,"chicken breast, butternut squash, olive oil, kale",American,dinner,486,59.2,19.6,19.1,4.4,40,high-protein;low-carb;weight-loss-friendly;gluten-free
+172,Slow Cooked Pork Stew,"pork tenderloin, potato, carrots, onion, vegetable broth",American,dinner,416,51.2,35.3,6.8,5.7,90,high-protein;low-fat;weight-loss-friendly;gluten-free
+173,Apple Slices with Peanut Butter,"apple, peanut butter",American,snack,209,6.6,21.6,12.8,4.4,5,low-carb;vegetarian;vegan;gluten-free
+174,Mixed Nuts,"almonds, walnuts, cashews",American,snack,357,10.9,13.1,31.8,4.5,2,low-carb;vegetarian;vegan;weight-loss-friendly
+175,Greek Yogurt with Honey,"greek yogurt, honey",American,snack,125,15.0,15.3,0.6,0.0,3,high-protein;low-carb;low-fat;vegetarian
+176,Hummus with Carrots,"chickpeas, tahini, olive oil, carrots",Middle Eastern,snack,357,12.2,38.3,18.8,11.2,8,high-fiber;vegetarian;vegan;weight-loss-friendly
+177,Trail Mix,"raisins, almonds, dark chocolate, pumpkin seeds",American,snack,356,10.7,32.6,22.1,6.0,3,vegetarian;vegan;weight-loss-friendly;gluten-free
+178,Cottage Cheese with Pineapple,"cottage cheese, pineapple",American,snack,187,17.0,15.6,6.5,1.1,3,high-protein;low-carb;low-fat;vegetarian
+179,Edamame Snack Bowl,"edamame, salt",Japanese,snack,146,14.3,11.9,6.2,6.2,8,high-protein;low-carb;low-fat;high-fiber
+180,Rice Cake with Almond Butter,"brown rice, almond butter, banana",American,snack,204,5.6,22.9,11.5,3.8,3,low-carb;low-fat;vegetarian;vegan
+181,Cheese and Crackers,"cheddar cheese, white bread",American,snack,281,15.2,15.3,17.5,0.7,3,low-carb;vegetarian;weight-loss-friendly;quick-meal
+182,Dark Chocolate and Almonds,"dark chocolate, almonds",American,snack,252,6.2,15.8,17.8,5.2,2,low-carb;vegetarian;vegan;gluten-free
+183,Veggie Sticks with Tzatziki-Style Yogurt Dip,"cucumber, bell pepper, plain yogurt, lemon",Mediterranean,snack,69,3.3,9.8,2.3,1.8,8,low-carb;low-fat;vegetarian;gluten-free
+184,Protein Shake,"whey protein powder, milk (2%), banana",American,snack,318,37.2,28.7,7.3,1.9,5,high-protein;low-fat;vegetarian;weight-loss-friendly
+185,Roasted Chickpeas,"chickpeas, olive oil, salt",Mediterranean,snack,302,11.6,35.6,13.4,9.9,30,high-fiber;vegetarian;vegan;weight-loss-friendly
+186,Fruit and Yogurt Cup,"plain yogurt, strawberries, blueberries",American,snack,127,5.6,17.0,4.9,2.2,3,low-carb;low-fat;vegetarian;gluten-free
+187,Pumpkin Seed and Dried Fruit Mix,"pumpkin seeds, dates, cherries",American,snack,235,8.3,28.4,12.3,3.9,2,vegetarian;vegan;gluten-free;dairy-free
+188,Deviled Eggs,"eggs, mayonnaise, mustard",American,snack,291,16.0,1.7,24.6,0.2,15,low-carb;vegetarian;weight-loss-friendly;gluten-free
+189,Banana with Almond Butter,"banana, almond butter",American,snack,212,5.3,26.6,11.4,4.7,3,low-fat;vegetarian;vegan;gluten-free
+190,Popcorn-Style Corn Snack,"corn, butter, salt",American,snack,153,3.5,21.0,8.0,2.4,10,low-carb;low-fat;vegetarian;gluten-free
+191,Sliced Pear with Walnuts,"pear, walnuts",American,snack,199,3.5,21.0,13.2,5.1,3,low-carb;vegetarian;vegan;gluten-free
+192,Turkey Roll-Ups,"turkey breast, cheddar cheese, cucumber",American,snack,248,34.9,1.8,10.8,0.2,5,high-protein;low-carb;low-fat;weight-loss-friendly
+193,Tahini Date Bites,"dates, tahini, chia seeds",Middle Eastern,snack,334,6.1,53.5,13.9,9.3,10,high-fiber;vegetarian;vegan;gluten-free
+194,Watermelon and Feta Bites,"watermelon, feta cheese",Mediterranean,snack,124,5.2,12.6,6.7,0.6,5,low-carb;low-fat;vegetarian;gluten-free
+195,Sunflower Seed Snack Mix,"sunflower seeds, raisins, dark chocolate",American,snack,288,7.0,27.7,17.7,4.5,2,vegetarian;vegan;gluten-free;dairy-free
+196,Pomegranate and Pistachio Bowl,"pomegranate, pistachios",Middle Eastern,snack,195,5.7,24.1,10.3,6.1,5,low-carb;low-fat;high-fiber;vegetarian
+197,Celery with Peanut Butter,"celery, peanut butter, raisins",American,snack,205,7.3,19.3,12.8,3.3,5,low-carb;vegetarian;vegan;gluten-free
+198,Peach Melba Yogurt Parfait,"plain yogurt, peach, raspberries, honey",American,breakfast,205,7.8,32.1,6.6,4.8,6,low-fat;vegetarian;gluten-free;quick-meal
+199,Spinach and Cheddar Egg Wrap,"tortilla (flour), eggs, spinach, cheddar cheese",American,breakfast,522,30.4,33.8,29.4,2.4,10,high-protein;vegetarian;quick-meal
+200,Almond Butter Banana Smoothie,"banana, almond butter, milk (2%), oats (rolled oats)",American,breakfast,446,17.4,60.8,17.5,8.4,6,high-fiber;vegetarian;weight-loss-friendly;gluten-free
+201,Pear and Walnut Oatmeal,"oats (rolled oats), pear, walnuts, milk (2%), cinnamon",American,breakfast,501,18.8,66.7,20.3,11.9,12,high-fiber;vegetarian;gluten-free;quick-meal
+202,Huevos Rancheros,"eggs, tortilla (corn), black beans, tomato, cheddar cheese",Mexican,breakfast,570,35.5,49.9,26.5,11.5,18,high-protein;high-fiber;vegetarian;gluten-free
+203,Asian Sesame Noodle Salad,"rice noodles, cucumber, carrots, edamame, sesame oil, soy sauce",Asian,lunch,337,11.1,45.5,13.6,6.2,15,high-fiber;vegetarian;vegan;weight-loss-friendly
+204,Mediterranean Tuna Salad,"tuna, chickpeas, cucumber, tomato, olive oil, feta cheese",Mediterranean,lunch,508,48.7,27.7,22.3,7.1,12,high-protein;high-fiber;gluten-free;balanced
+205,Turkey and Hummus Wrap,"tortilla (flour), turkey breast, chickpeas, lettuce, tahini",Middle Eastern,lunch,511,43.2,53.0,14.0,7.8,10,high-protein;high-fiber;dairy-free;balanced
+206,Chicken and Barley Bowl,"chicken breast, barley, kale, olive oil",American,lunch,501,50.9,32.6,18.2,5.6,25,high-protein;dairy-free;balanced
+207,Crab-Style Shrimp Roll,"shrimp, white bread, mayonnaise, lettuce, celery",American,lunch,434,40.6,36.1,14.0,2.4,15,high-protein;weight-loss-friendly;dairy-free;balanced
+208,Roasted Vegetable Quinoa Salad,"quinoa, zucchini, bell pepper, onion, olive oil, feta cheese",Mediterranean,lunch,374,11.3,36.0,21.1,5.9,25,vegetarian;weight-loss-friendly;gluten-free
+209,Baked Salmon with Farro Pilaf,"salmon, farro, spinach, lemon",Mediterranean,dinner,776,51.8,83.1,26.0,11.6,30,high-protein;high-fiber;weight-gain-friendly;dairy-free
+210,Chicken Cacciatore,"chicken thigh, tomato, bell pepper, onion, mushroom",Italian,dinner,472,53.6,15.3,21.4,4.3,50,high-protein;low-carb;weight-loss-friendly;gluten-free
+211,Pork and Vegetable Stir Fry,"pork tenderloin, broccoli, carrots, brown rice, soy sauce",Chinese,dinner,471,51.9,46.7,7.7,5.8,25,high-protein;low-fat;weight-loss-friendly;gluten-free
+212,Baked Turkey Meatballs in Marinara,"ground turkey, whole wheat pasta, tomato, parmesan cheese",Italian,dinner,622,66.8,41.1,21.6,7.0,35,high-protein;high-fiber;weight-gain-friendly;balanced
+213,Cod en Papillote with Vegetables,"cod, zucchini, tomato, olive oil, lemon",French,dinner,273,31.8,5.8,13.6,1.8,30,high-protein;low-carb;weight-loss-friendly;gluten-free
+214,Beef and Black Bean Chili,"ground beef (lean), black beans, tomato, onion",Mexican,dinner,602,60.1,39.8,22.5,13.5,40,high-protein;high-fiber;weight-gain-friendly;gluten-free
+215,Chicken Korma,"chicken thigh, white rice, heavy cream, onion, coconut oil",Indian,dinner,852,54.8,48.1,47.5,1.5,45,high-protein;weight-gain-friendly;gluten-free
+216,Grilled Swordfish-Style Tuna Steak,"tuna, quinoa, asparagus, olive oil, lemon",Mediterranean,dinner,507,57.5,29.6,16.7,5.3,25,high-protein;gluten-free;dairy-free
+217,Cucumber Hummus Bites,"cucumber, chickpeas, tahini, olive oil",Mediterranean,snack,305,10.8,30.8,16.9,8.5,8,high-fiber;vegetarian;vegan;weight-loss-friendly
+218,Cottage Cheese and Berries,"cottage cheese, blueberries, honey",American,snack,206,17.1,20.4,6.6,1.5,3,high-protein;low-carb;low-fat;vegetarian
+219,Peanut Butter Rice Cakes,"brown rice, peanut butter",American,snack,154,5.8,11.7,10.3,1.7,3,low-carb;low-fat;vegetarian;vegan
+220,Dried Fruit and Nut Bar Style Mix,"dates, cashews, chia seeds",American,snack,270,6.0,40.2,11.9,6.8,3,low-fat;high-fiber;vegetarian;vegan

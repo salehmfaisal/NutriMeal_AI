@@ -1,0 +1,141 @@
+ingredient_name,calories_per_100g,protein_g,carbs_g,fat_g,fiber_g,category,benefit_blurb
+Chicken Breast,165,31.0,0.0,3.6,0.0,protein,Lean protein that supports muscle repair and growth
+Chicken Thigh,209,26.0,0.0,10.9,0.0,protein,Juicy protein source rich in iron and zinc
+Salmon,208,20.4,0.0,13.4,0.0,protein,Rich in omega-3s for heart and brain health
+Tuna,132,28.0,0.0,1.3,0.0,protein,Very lean protein packed with selenium
+Eggs,155,13.0,1.1,11.0,0.0,protein,Complete protein with choline for brain health
+Egg Whites,52,10.9,0.7,0.2,0.0,protein,"Pure low-fat protein, great for lean bulking"
+Tofu,76,8.0,1.9,4.8,0.3,protein,Plant protein rich in calcium and iron
+Tempeh,192,20.3,7.6,10.8,9.0,protein,Fermented soy protein that aids gut health
+Lentils,116,9.0,20.1,0.4,7.9,protein,Plant protein loaded with fiber for fullness
+Black Beans,132,8.9,23.7,0.5,8.7,protein,High fiber legume that stabilizes blood sugar
+Kidney Beans,127,8.7,22.8,0.5,6.4,protein,Fiber-rich beans supporting heart health
+Chickpeas,164,8.9,27.4,2.6,7.6,protein,Versatile legume high in plant protein and fiber
+Ground Beef (Lean),217,26.1,0.0,12.0,0.0,protein,Iron-rich protein that supports energy levels
+Ground Turkey,176,27.0,0.0,7.0,0.0,protein,Lean poultry protein lower in saturated fat
+Pork Tenderloin,143,26.0,0.0,3.5,0.0,protein,Lean cut rich in thiamine and protein
+Shrimp,99,24.0,0.2,0.3,0.0,protein,Low-fat protein high in selenium and B12
+Cod,82,17.8,0.0,0.7,0.0,protein,"Very lean white fish, gentle on digestion"
+Tilapia,96,20.1,0.0,1.7,0.0,protein,"Mild, lean fish that's an easy protein source"
+Greek Yogurt,59,10.0,3.6,0.4,0.0,protein,Probiotic-rich protein that supports gut health
+Cottage Cheese,98,11.1,3.4,4.3,0.0,protein,High-casein protein that curbs hunger for hours
+Turkey Breast,135,30.1,0.0,1.0,0.0,protein,Very lean poultry protein for weight management
+Bacon,541,37.0,1.4,42.0,0.0,protein,"Savory pork product, best enjoyed in moderation"
+Ham,145,21.0,1.5,5.5,0.0,protein,Convenient cured protein for quick meals
+Edamame,122,11.9,9.9,5.2,5.2,protein,Whole soybean packed with plant protein and folate
+Whey Protein Powder,400,80.0,8.0,6.0,1.0,protein,Fast-absorbing protein ideal post-workout
+Duck Breast,201,23.5,0.0,11.2,0.0,protein,Rich poultry protein with a deep flavor
+Sardines,208,24.6,0.0,11.5,0.0,protein,Small fish loaded with omega-3s and calcium
+Brown Rice,123,2.7,25.6,0.9,1.6,carb,"Whole grain that provides steady, lasting energy"
+White Rice,130,2.7,28.2,0.3,0.4,carb,Easily digestible carb for quick energy
+Quinoa,120,4.4,21.3,1.9,2.8,carb,Complete-protein grain with balanced carbs
+Oats (Rolled Oats),389,16.9,66.3,6.9,10.6,carb,Beta-glucan fiber that helps lower cholesterol
+Whole Wheat Bread,247,13.0,41.0,3.5,6.0,carb,Whole grain bread with extra fiber vs white
+White Bread,265,9.0,49.0,3.2,2.4,carb,"Soft everyday bread, quick source of carbs"
+Whole Wheat Pasta,124,5.3,25.0,1.1,3.9,carb,Fiber-rich pasta that digests more slowly
+White Pasta,131,5.0,25.0,1.1,1.3,carb,"Classic pasta, a quick source of carb energy"
+Sweet Potato,86,1.6,20.1,0.1,3.0,carb,Beta-carotene rich carb that supports eye health
+Potato,77,2.0,17.0,0.1,2.2,carb,Filling carb with potassium for muscle function
+Couscous,112,3.8,23.2,0.2,1.4,carb,"Light semolina grain, quick-cooking carb base"
+Barley,123,2.3,28.2,0.4,3.8,carb,Chewy grain high in soluble fiber
+Tortilla (Corn),218,5.7,44.6,2.9,6.3,carb,"Whole-grain corn wrap, naturally gluten-free"
+Tortilla (Flour),310,8.2,51.0,7.5,2.6,carb,"Soft wheat wrap, versatile for many dishes"
+Bagel,250,10.0,49.0,1.5,2.1,carb,"Dense bread roll, hearty source of carbs"
+Cornmeal/Polenta,370,8.1,79.0,3.6,7.3,carb,"Ground corn carb, naturally gluten-free"
+Buckwheat,343,13.3,71.5,3.4,10.0,carb,Gluten-free pseudo-grain rich in fiber
+Rice Noodles,109,1.8,25.0,0.2,1.0,carb,"Light gluten-free noodle, easy to digest"
+Whole Wheat Flour,340,13.2,72.0,2.5,10.7,carb,Fiber-rich flour for hearty baking
+Bulgur,83,3.1,18.6,0.2,4.5,carb,Quick-cooking wheat grain high in fiber
+Farro,340,13.0,67.0,2.5,8.5,carb,Ancient grain with nutty flavor and fiber
+Broccoli,34,2.8,6.6,0.4,2.6,vegetable,Cruciferous veg high in vitamin C and fiber
+Spinach,23,2.9,3.6,0.4,2.2,vegetable,Leafy green rich in iron and folate
+Kale,49,4.3,8.8,0.9,3.6,vegetable,Nutrient-dense green high in vitamin K
+Carrots,41,0.9,9.6,0.2,2.8,vegetable,Beta-carotene rich veg supporting eye health
+Bell Pepper,31,1.0,6.0,0.3,2.1,vegetable,Crisp veg with more vitamin C than an orange
+Onion,40,1.1,9.3,0.1,1.7,vegetable,Aromatic base veg with prebiotic fiber
+Garlic,149,6.4,33.1,0.5,2.1,vegetable,Pungent bulb with immune-supporting compounds
+Tomato,18,0.9,3.9,0.2,1.2,vegetable,Juicy veg rich in antioxidant lycopene
+Cucumber,15,0.7,3.6,0.1,0.5,vegetable,Hydrating low-calorie veg with high water content
+Zucchini,17,1.2,3.1,0.3,1.0,vegetable,"Light summer squash, low-cal and versatile"
+Mushroom,22,3.1,3.3,0.3,1.0,vegetable,Umami-rich fungus with B vitamins
+Cauliflower,25,1.9,5.0,0.3,2.0,vegetable,"Low-carb cruciferous veg, a rice substitute"
+Asparagus,20,2.2,3.9,0.1,2.1,vegetable,Spring veg high in folate and vitamin K
+Green Beans,31,1.8,7.0,0.2,2.7,vegetable,Crisp veg with fiber and vitamin C
+Brussels Sprouts,43,3.4,8.9,0.3,3.8,vegetable,Mini cabbage packed with fiber and vitamin K
+Cabbage,25,1.3,5.8,0.1,2.5,vegetable,Crunchy veg rich in vitamin C and fiber
+Lettuce,15,1.4,2.9,0.2,1.3,vegetable,"Light, hydrating base for salads"
+Celery,16,0.7,3.0,0.2,1.6,vegetable,Crunchy low-cal veg with hydrating fiber
+Eggplant,25,1.0,5.9,0.2,3.0,vegetable,Meaty veg rich in antioxidants
+Peas,81,5.4,14.5,0.4,5.7,vegetable,Sweet veg with plant protein and fiber
+Corn,96,3.4,21.0,1.5,2.4,vegetable,Sweet veg providing energizing carbs
+Beet,43,1.6,9.6,0.2,2.8,vegetable,Earthy root veg that supports blood flow
+Radish,16,0.7,3.4,0.1,1.6,vegetable,"Peppery low-cal root veg, crisp texture"
+Pumpkin,26,1.0,6.5,0.1,0.5,vegetable,Low-cal squash rich in vitamin A
+Butternut Squash,45,1.0,11.7,0.1,2.0,vegetable,Sweet winter squash high in vitamin A
+Bok Choy,13,1.5,2.2,0.2,1.0,vegetable,Mild Asian green rich in vitamins A and C
+Sweet Corn,86,3.3,19.0,1.2,2.0,vegetable,"Sweet, fiber-containing veg for energy"
+Banana,89,1.1,22.8,0.3,2.6,fruit,Potassium-rich fruit that fuels workouts
+Apple,52,0.3,13.8,0.2,2.4,fruit,Crisp fruit with fiber that supports fullness
+Blueberries,57,0.7,14.5,0.3,2.4,fruit,Antioxidant-rich berry that supports brain health
+Avocado,160,2.0,8.5,14.7,6.7,fruit,Creamy fruit rich in heart-healthy fats
+Orange,47,0.9,11.8,0.1,2.4,fruit,Vitamin C rich citrus that boosts immunity
+Strawberries,32,0.7,7.7,0.3,2.0,fruit,Low-cal berry loaded with vitamin C
+Grapes,69,0.7,18.1,0.2,0.9,fruit,Sweet snack fruit with antioxidant polyphenols
+Mango,60,0.8,15.0,0.4,1.6,fruit,Tropical fruit rich in vitamin A and C
+Pineapple,50,0.5,13.1,0.1,1.4,fruit,Tangy fruit with digestive enzyme bromelain
+Watermelon,30,0.6,7.6,0.2,0.4,fruit,Hydrating fruit that's naturally low calorie
+Raspberries,52,1.2,11.9,0.7,6.5,fruit,Berry with one of the highest fiber contents
+Blackberries,43,1.4,9.6,0.5,5.3,fruit,Dark berry rich in fiber and antioxidants
+Peach,39,0.9,9.5,0.3,1.5,fruit,Juicy stone fruit with vitamin C
+Pear,57,0.4,15.2,0.1,3.1,fruit,Fiber-rich fruit that supports digestion
+Kiwi,61,1.1,14.7,0.5,3.0,fruit,Tangy fruit packing more vitamin C than an orange
+Lemon,29,1.1,9.3,0.3,2.8,fruit,Zesty citrus rich in vitamin C
+Lime,30,0.7,10.5,0.2,2.8,fruit,Tart citrus that brightens dishes with vitamin C
+Dates,277,1.8,75.0,0.2,6.7,fruit,Naturally sweet fruit that's a quick energy source
+Raisins,299,3.1,79.2,0.5,3.7,fruit,"Concentrated dried fruit, energy-dense snack"
+Cherries,63,1.1,16.0,0.2,2.1,fruit,Sweet fruit with anti-inflammatory antioxidants
+Pomegranate,83,1.7,18.7,1.2,4.0,fruit,Jewel-toned fruit rich in polyphenol antioxidants
+Milk (Whole),61,3.2,4.8,3.3,0.0,dairy,Calcium-rich dairy that supports bone health
+Milk (2%),50,3.4,4.9,2.0,0.0,dairy,Reduced-fat dairy with calcium and vitamin D
+Cheddar Cheese,403,25.0,1.3,33.0,0.0,dairy,Sharp cheese rich in calcium and protein
+Mozzarella Cheese,280,22.0,2.2,17.0,0.0,dairy,Mild melty cheese with good protein content
+Butter,717,0.9,0.1,81.1,0.0,dairy,"Rich dairy fat, best used in moderation"
+Cream Cheese,342,6.0,4.1,34.0,0.0,dairy,"Creamy spread, a source of calcium"
+Parmesan Cheese,431,38.5,4.1,29.0,0.0,dairy,Hard cheese packed with protein and calcium
+Sour Cream,198,2.4,4.6,19.0,0.0,dairy,Tangy dairy topping rich in calcium
+Heavy Cream,340,2.1,2.8,36.1,0.0,dairy,"Rich dairy fat for creamy, indulgent dishes"
+Ricotta Cheese,174,11.3,3.0,13.0,0.0,dairy,Soft cheese with a good protein-to-fat ratio
+Feta Cheese,264,14.2,4.1,21.3,0.0,dairy,Tangy cheese rich in calcium and protein
+Plain Yogurt,61,3.5,4.7,3.3,0.0,dairy,Probiotic dairy that supports gut health
+Olive Oil,884,0.0,0.0,100.0,0.0,fat,Heart-healthy monounsaturated fat
+Coconut Oil,862,0.0,0.0,99.1,0.0,fat,"Saturated plant fat, stable for high-heat cooking"
+Avocado Oil,884,0.0,0.0,100.0,0.0,fat,Neutral oil rich in monounsaturated fat
+Almonds,579,21.2,21.6,49.9,12.5,fat,Crunchy nut high in vitamin E and healthy fat
+Peanut Butter,588,25.1,20.0,50.4,6.0,fat,Creamy spread with protein and healthy fats
+Almond Butter,614,21.0,19.0,55.5,10.3,fat,Nutty spread rich in vitamin E and fiber
+Chia Seeds,486,16.5,42.1,30.7,34.4,fat,Tiny seed with huge omega-3 and fiber content
+Walnuts,654,15.2,13.7,65.2,6.7,fat,Nut rich in plant-based omega-3 fats
+Flaxseed,534,18.3,28.9,42.2,27.3,fat,Ground seed high in omega-3s and lignans
+Cashews,553,18.2,30.2,43.9,3.3,fat,Creamy nut with magnesium and healthy fat
+Pumpkin Seeds,559,30.2,10.7,49.0,6.0,fat,Seed rich in magnesium and plant protein
+Sunflower Seeds,584,20.8,20.0,51.5,8.6,fat,Seed packed with vitamin E and healthy fat
+Sesame Oil,884,0.0,0.0,100.0,0.0,fat,Nutty oil with antioxidant compounds
+Tahini,595,17.0,21.2,53.8,9.3,fat,Sesame paste rich in healthy fats and minerals
+Pistachios,560,20.2,27.2,45.3,10.6,fat,Nut high in protein and antioxidants
+Honey,304,0.3,82.4,0.0,0.2,other,Natural sweetener with trace antioxidants
+Sugar (White),387,0.0,100.0,0.0,0.0,other,"Pure sweetener, best used sparingly"
+Salt,0,0.0,0.0,0.0,0.0,other,"Mineral seasoning, use in moderation for sodium"
+Soy Sauce,53,8.1,4.9,0.6,0.8,other,Savory condiment adding umami depth
+Black Pepper,251,10.4,63.9,3.3,25.3,other,Pungent spice with digestive benefits
+Cinnamon,247,4.0,80.6,1.2,53.1,other,Warm spice that may help regulate blood sugar
+Vinegar (Apple Cider),21,0.0,0.9,0.0,0.0,other,Tangy condiment linked to blood sugar support
+Maple Syrup,260,0.0,67.0,0.1,0.0,other,Natural sweetener with trace minerals
+Mustard,66,4.4,5.8,4.0,3.3,other,"Tangy condiment, low in calories"
+Ketchup,101,1.2,25.8,0.2,0.4,other,"Sweet-tangy condiment, use in moderation"
+Mayonnaise,680,1.0,0.6,75.0,0.0,other,"Creamy condiment, calorie-dense so use sparingly"
+Vanilla Extract,288,0.1,12.7,0.1,0.0,other,Aromatic flavoring used in small amounts
+Baking Powder,53,0.0,27.7,0.0,0.2,other,Leavening agent used in small quantities
+Cocoa Powder,228,19.6,57.9,13.7,37.0,other,Antioxidant-rich flavoring high in fiber
+Dark Chocolate,546,7.8,45.9,31.3,11.0,other,"Antioxidant-rich treat, best in moderation"
+Vegetable Broth,5,0.3,0.9,0.1,0.0,other,Low-calorie base that adds savory flavor
+Chicken Broth,4,0.6,0.3,0.1,0.0,other,Light savory base rich in flavor
